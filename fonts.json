@@ -1,0 +1,13 @@
+{
+  "repo_name": "犬神 精简版",
+  "repo_author": "Cud116",
+  "repo_icon": "https://github.com/Cud116.png",
+  "fonts": [
+    {
+      "name": "犬神 精简版",
+      "url": "https://github.com/Cud116/quanshen-fit/raw/refs/heads/main/fonts/quanshen-fit.ttf",
+      "format": "truetype"
+    }
+  ],
+  "emojis": []
+}
